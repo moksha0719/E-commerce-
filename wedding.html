@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Collection | Printlerry</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/wedding.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Printlerry</div>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="custom.html">Custom Orders</a>
+            <a href="wedding.html">Wedding</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">🛒</a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h1>Custom Cards & Invitations 💌</h1>
+        
+        <div class="cards-grid">
+            <div class="wedding-card">
+                <h3>Thank You Card</h3>
+                <p>LKR 10 per card</p>
+                <button onclick="orderNow('Thank You Card', 10)">Order Now</button>
+            </div>
+            
+            <div class="wedding-card">
+                <h3>Logo Design</h3>
+                <p>LKR 20 per card</p>
+                <button onclick="orderNow('Logo Design', 20)">Order Now</button>
+            </div>
+            
+            <div class="wedding-card">
+                <h3>Business Card</h3>
+                <p>LKR 20 per card</p>
+                <button onclick="orderNow('Business Card', 20)">Order Now</button>
+            </div>
+            
+            <div class="wedding-card">
+                <h3>Logo Sticker</h3>
+                <p>LKR 20 per card</p>
+                <button onclick="orderNow('Logo Sticker', 20)">Order Now</button>
+            </div>
+            
+            <div class="wedding-card">
+                <h3>Name Sticker</h3>
+                <p>LKR 30 per card</p>
+                <button onclick="orderNow('Name Sticker', 30)">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Printlerry | Made with Printlerry</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="wedding.js"></script>
+</body>
+</html>

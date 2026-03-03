@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Orders | Printlerry</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Printlerry</div>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="custom.html">Custom Orders</a>
+            <a href="wedding.html">Wedding</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">🛒</a>
+        </div>
+    </nav>
+
+    <div class="custom-container">
+        <h1>Make It Personal 💕</h1>
+        
+        <input type="text" id="customerName" placeholder="Your Name">
+        <input type="text" id="productType" placeholder="Product Type">
+        <textarea id="designDescription" placeholder="Describe your design"></textarea>
+        
+        <button onclick="sendCustomRequest()">Submit Custom Request</button>
+    </div>
+
+    <footer>
+        <p>© 2026 Printlerry | Made with Printlerry</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="custom.js"></script>
+</body>
+</html>

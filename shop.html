@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Printlerry</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Printlerry</div>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="custom.html">Custom Orders</a>
+            <a href="wedding.html">Wedding</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">🛒</a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h1>Our Cute Collection 💗</h1>
+        
+        <div class="grid">
+            <div class="product">
+                <img src="earrings.jpeg" alt="Crystal Earrings">
+                <h3>Crystal Earrings</h3>
+                <p>LKR 200</p>
+                <button onclick="addToCart('Crystal Earrings', 200)">Add to Cart</button>
+            </div>
+            
+            <div class="product">
+                <img src="Water Bottle.jpeg" alt="Custom Water Bottle">
+                <h3>Water Bottle</h3>
+                <p>LKR 600</p>
+                <button onclick="addToCart('Water Bottle', 800)">Add to Cart</button>
+            </div>
+            
+            <div class="product">
+                <img src="highlight.jpeg" alt="Pastel Stationery Set">
+                <h3>Highlight</h3>
+                <p>LKR 100</p>
+                <button onclick="addToCart('Highlight', 200)">Add to Cart</button>
+            </div>
+
+             <div class="product">
+                <img src="NoteBook.jpeg" alt="Custom Water Bottle">
+                <h3>Notebook</h3>
+                <p>LKR 200</p>
+                <button onclick="addToCart('Note book', 800)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="Hand Cream.jpeg" alt="Custom Water Bottle">
+                <h3>Hand Cream</h3>
+                <p>LKR 200</p>
+                <button onclick="addToCart('Handcream', 800)">Add to Cart</button>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Printlerry | Made with Printlerry</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>
